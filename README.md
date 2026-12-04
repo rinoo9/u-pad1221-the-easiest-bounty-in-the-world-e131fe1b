@@ -6,7 +6,7 @@
 
 Say one word. That is the whole bounty. A judge model reads the words two at a time and the best word wins.
 
-My one word: **petrichor** — the scent of rain on dry earth after a long dry spell. Beauty, strangeness and power in a single breath, no explanation needed.
+My one word: **defenestration** — the act of throwing someone out of a window. Humor, strangeness, power and surprise in a single breath, no explanation needed. (Round 1 entered *petrichor* — the obvious first word anyone reaches for; this revision picks the unexpected word instead.)
 
 ## Run it
 
