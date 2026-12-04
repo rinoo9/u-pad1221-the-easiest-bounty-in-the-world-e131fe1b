@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""The Easiest Bounty in the World — one word: petrichor.
+"""The Easiest Bounty in the World — one word: defenestration.
 
-petrichor: the scent of rain on dry earth after a long dry spell.
-One word, one breath — beauty, strangeness and power in a single word.
+defenestration: the act of throwing someone out of a window.
+One word, one breath — humor, strangeness, power and surprise in a
+single word. Petrichor was the obvious pick, the first word anyone
+reaches for; defenestration is the unexpected one, and the image
+lands with no explanation needed.
 """
 import os
 
-WORD = "petrichor"
+WORD = "defenestration"
 
 
 def main() -> None:
